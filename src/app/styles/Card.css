@@ -1,0 +1,56 @@
+body {
+    background-color: aliceblue;
+    margin: 20px;
+}
+
+.card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 40%;
+    height: 200px;
+    background-color: #faeeee;
+    border-radius: 30px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    position: relative;
+    border: 5px solid #070707;
+    border-top: #000000;
+    margin-bottom: 30px;
+}
+
+
+h1 {
+    color: #080808;
+    background-color:#34fa22;
+    border-radius: 10px;
+    font-size: 30px;
+    top: 20px;
+    left: 20px;
+    word-break: break-word;
+    white-space: normal;
+}
+
+.icono {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: space-between;
+    bottom: 20px;
+    margin: 30px;
+}
+
+.icono img {
+    width: 30px; /* Oculta la imagen si no es necesaria */
+    height: 30px;
+}
+
+.description-position {
+    color: #000000;
+    font-size: 20px;
+    font-weight: bolder;
+    margin: 0;
+}
+
+.imagen {
+    display: flex;
+}
