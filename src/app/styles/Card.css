@@ -3,17 +3,20 @@ body {
     margin: 20px;
 }
 
+.icono #image{ 
+    width: 180px;
+    height: 150px;
+}
+
+.lista-task{
+    display: flex;
+    justify-content:space-evenly;
+}
 
 .card {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    width: 80%;
-    height: 200px;
-    background-color: #faeeee;
+    background-color: #39126c;
     border-radius: 30px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-    position: relative;
     border: 5px solid #070707;
     border-top: #000000;
     margin-bottom: 30px;
@@ -27,7 +30,7 @@ body {
 
 h1 {
     color: #080808;
-    background-color:#34fa22;
+    background-color: #fffffff9;
     border-radius: 10px;
     font-size: 30px;
     top: 20px;
@@ -39,6 +42,7 @@ h1 {
 .icono {
     display: flex;
     flex-direction: column;
+    align-items: center;
     gap: 35px;
     justify-content: space-between;
     bottom: 20px;
@@ -57,51 +61,3 @@ h1 {
     margin: 0;
 }
 
-.lista-task {
-  display: grid;
-  grid-template-columns: 1fr 1fr; /* dos columnas */
-  gap: 25px; /* espacio entre columnas y filas */
-}
-
-
-.imagen {
-    display: flex;
-    height: 50%;
-    margin: 20px;
-}
-
-.tarjeta1{
-    background-color: rgb(243,243,243);
-
-}
-.tarjeta2{
-    background-color:rgb(185, 255, 102);
-}
-
-.tarjeta2 h1{
-    background-color:rgb(243,243,243);
-}
-
-.tarjeta3{
-    background-color: rgba(25, 26, 35)
-}
-.tarjeta3 h1{
-    background-color: rgba(243,243,243)
-}
-.tarjeta4{
-    background-color:rgb(243,243,243);
-}
-.tarjeta5{
-    background-color:  rgb(185, 255, 102);
-}
-.tarjeta6{
-    background-color: rgba(25, 26, 35)
-}
-
-.tarjeta6 h1{
-    background-color: rgba(243,243,243)
-}
-
-.tarjeta6 p, .tarjeta3 p{
-    color: rgba(243,243,243)
-}

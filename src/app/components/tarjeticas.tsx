@@ -5,40 +5,28 @@ import { Images } from "../assents/images";
 
 const variantes =[
     {
-        title:"Search engine optimization",
-        description:"Learn More",
-        image:Images.image3,
+        title:"Santander",
+        description:"Tierra del salvador",
+        image:Images.image1,
         clasname:"tarjeta1"
     },
     {
-        title:"Pay-per-click advertising",
-        description:"Learn More",
+        title:"caldas",
+        description:"Muy caliente ",
         image:Images.image2,
         clasname:"tarjeta2"
     },
-    {
-        title:"Social Media Marketing",
-        description:"Learn More",
+        {
+        title:"jerico",
+        description:"Iglesia muy turistica",
         image:Images.image3,
-        clasname:"tarjeta3"
+        clasname:"tarjeta"
     },
     {
-        title:"Email Marketing",
-        description:"Learn More",
-        image:Images.imagen4,
-        clasname:"tarjeta4"
-    },
-    {
-        title:"Content Creation",
-        description:"Learn More",
-        image:Images.imagen5,
-        clasname:"tarjeta5"
-    },
-    {
-        title:"Analytic and Tracking",
-        description:"Learn More",
-        image:Images.imagen6,
-        clasname:"tarjeta6"
+        title:"bolivar",
+        description:"Tierra de valientes",
+        image:Images.image2,
+        clasname:"tarjeta2"
     }
 ]
 export const Muchas:React.FC =() => {
