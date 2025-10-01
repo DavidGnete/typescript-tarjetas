@@ -11,7 +11,7 @@ interface prueba {
 }
 
 
-export const Cards: React.FC<prueba>= ({title, description,clasname}) => {
+export const Cards: React.FC<prueba>= ({title, description,clasname,image}) => {
   return(
     <div className={`card ${clasname}`}>
             <div className="icono">
@@ -20,7 +20,7 @@ export const Cards: React.FC<prueba>= ({title, description,clasname}) => {
             <p className="description-position description">{description}</p>
             </div>
             <div className="imagen">
-            <img className="icono2" src={Images.image2} alt={`${title} icon`} />
+            <img className="icono2" src={image} alt={`${title} icon`} />
         </div>
     </div>
   )

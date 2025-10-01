@@ -1,25 +1,44 @@
 import React from "react";
 import { Cards } from './cards';
-import Image from 'next/image';
+import { Images } from "../assents/images";
+
 
 const variantes =[
     {
-        title:"los nueve caminos",
-        description:"aleluya",
-        image:"/icono.png",
+        title:"Search engine optimization",
+        description:"Learn More",
+        image:Images.image3,
         clasname:"tarjeta1"
     },
     {
-        title:"SocMarketinial Media g",
-        description:"Social Media",
-        image:"/icono.png",
+        title:"Pay-per-click advertising",
+        description:"Learn More",
+        image:Images.image2,
         clasname:"tarjeta2"
     },
     {
-        title:"holaa",
-        description:"aleluya",
-        image:"/icono.png",
+        title:"Social Media Marketing",
+        description:"Learn More",
+        image:Images.image3,
         clasname:"tarjeta3"
+    },
+    {
+        title:"Email Marketing",
+        description:"Learn More",
+        image:Images.imagen4,
+        clasname:"tarjeta4"
+    },
+    {
+        title:"Content Creation",
+        description:"Learn More",
+        image:Images.imagen5,
+        clasname:"tarjeta5"
+    },
+    {
+        title:"Analytic and Tracking",
+        description:"Learn More",
+        image:Images.imagen6,
+        clasname:"tarjeta6"
     }
 ]
 export const Muchas:React.FC =() => {
